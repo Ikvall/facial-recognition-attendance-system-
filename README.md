@@ -1,2 +1,1 @@
-# facial-recognition-attendance-system-
-my student attendance system 
+# facial-recognition-attendance-system
