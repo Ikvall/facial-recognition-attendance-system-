@@ -10,7 +10,7 @@ class FaceTrainer:
         self.recognition = recognition
 
     def capture(self, name, camera):
-        """Capture varied face crops; ESC cancels. Uses a separate OpenCV preview."""
+        """captures varied face crops; ESC cancels."""
         folder = FACES / name
         folder.mkdir(parents=True, exist_ok=True)
 
