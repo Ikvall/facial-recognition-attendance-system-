@@ -1,5 +1,6 @@
-customtkinter
-opencv-contrib-python
-numpy
-Pillow
-mediapipe
+modules i used:
+> customtkinter
+> opencv-contrib-python
+> numpy
+> Pillow
+> mediapipe
