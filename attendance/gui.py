@@ -12,6 +12,7 @@ class AttendanceSystemGUI:
     def __init__(self, db, recognition, trainer, registration):
         self.db, self.recognition = db, recognition
         self.trainer, self.registration = trainer, registration
+        
         ct.set_appearance_mode('dark')
         ct.set_default_color_theme('green')
         self.app = ct.CTk()
