@@ -29,7 +29,9 @@ unregistered students enter their full name and the registeration code for the c
 ### 2 - Image capture
 The application captures up to 30 facial images for each student and these images are comverted into grayscale and saved for training. 
 ### 3 - model training
+The captured facial images are used to train the LBPH recognition model and then its saved along with the student label mappings for future recognition.
 ### 4 - facial recognition
+Haar Cascade detects faces through the webcam whilst LBPH identifies the registered students and updates their attendance in the SQLite database when the recognition conditions are met. 
 ## What I Learned
 Through developing this project I gained experience with:
 - OOP
