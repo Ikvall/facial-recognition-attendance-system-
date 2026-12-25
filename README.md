@@ -1,6 +1,6 @@
 # facial-recognition-attendance-system
 A python desktop application that uses LBPH facial recognition to identify registered students and manage attendance records. 
-I developed this project os that I could explore a range of python modules further as well as improve my understanding of database management and OOP.
+I developed this project so that I could explore different Python libraries fand improve my understanding of database management and OOP.
 
 ## Features
 - student registeration
